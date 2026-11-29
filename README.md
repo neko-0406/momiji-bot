@@ -1,1 +1,3 @@
-# momiji-bot
+# Momiji-bot
+
+discordのbot
