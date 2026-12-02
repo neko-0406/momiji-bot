@@ -18,7 +18,7 @@ impl DiscordClient {
 
     pub async fn run(&self) -> Result<(), DiscordAPIError> {
         let gateway_object = get_gateway(&self).await?;
-        println!("Gateway Object: {:#?}", gateway_object);
+
         Ok(())
     }
 }
